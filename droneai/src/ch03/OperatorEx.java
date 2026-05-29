@@ -11,7 +11,7 @@ public class OperatorEx {
 		j=0;
 		
 		j= ++i;
-		System.out.println("j= ++i; 실행후, i=" + i +", j=" = j);
+		System.out.println("j=++i; 실행후, i=" + i +", j=" = j);
 	}
 
 }
