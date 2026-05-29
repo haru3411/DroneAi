@@ -2,11 +2,15 @@ package ch03;
 
 public class OperatorEx3 {
 	public static void main(String args[])  {
-		int i = 5, j=5;
+		int a = 10;
+		int b = 4;
 				
-		System.out.println(i);
-		System.out.println(i);
-		System.out.println(i);
+		System.out.println("%d + %d = %d%n, a, b, a + b");
+		System.out.println("%d - %d = %d%n, a, b, a - b");
+		System.out.println("%d * %d = %d%n, a, b, a * b");
+		System.out.println("%d / %d = %d%n, a, b, a / b");
+		System.out.println("%d / %f = %f%n, a, (float)b, a / (float)b ");
+		
 	}
 
 }

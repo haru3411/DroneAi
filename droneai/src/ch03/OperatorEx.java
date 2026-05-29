@@ -2,16 +2,9 @@ package ch03;
 
 public class OperatorEx {
 	public static void main(String args[])  {
-		int i=5, j=0;
-		
-		j = i++;
-		System.out.println("j=i++; 실행후, i=" + i +", j=" + j);
-		
-		i=5;
-		j=0;
-		
-		j= ++i;
-		System.out.println("j=++i; 실행후, i=" + i +", j=" = j);
+		byte a = 10;
+		byte b = 30;
+		byte c = (byte)(a + b);
+		System.out.println(c);
 	}
-
 }
